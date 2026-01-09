@@ -32,5 +32,12 @@ MainApp.java
 2. Open the project in Eclipse or IntelliJ IDEA
 3. Run the MainApp.java file
 
+## Future Enhancements
+- JavaFX based graphical user interface
+- File handling for persistent product and cart data
+- Discount and coupon management
+- Spring Boot REST API version
+- Database integration (MySQL)
+
 ## Author
 Divya Darshika
